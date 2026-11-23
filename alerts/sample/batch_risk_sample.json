@@ -1,0 +1,100 @@
+[
+  {
+    "batch_id": "KC-07-20261123-AM",
+    "centre_id": "KC-07",
+    "shift": "AM",
+    "risk_score": 0.82,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "Tank still 7.4°C after 3h. Check chiller and stir milk",
+      "Cooling rate below 1.2°C/hr"
+    ],
+    "scored_at": "2026-11-23T09:15:00+05:30"
+  },
+  {
+    "batch_id": "KC-01-20261123-AM",
+    "centre_id": "KC-01",
+    "shift": "AM",
+    "risk_score": 0.15,
+    "risk_level": "LOW",
+    "top_reasons": ["Cooled to 3.8°C within 2.5h"],
+    "scored_at": "2026-11-23T09:15:00+05:30"
+  },
+  {
+    "batch_id": "KC-04-20261123-AM",
+    "centre_id": "KC-04",
+    "shift": "AM",
+    "risk_score": 0.54,
+    "risk_level": "MEDIUM",
+    "top_reasons": ["Slow initial cooling; monitor compressor"],
+    "scored_at": "2026-11-23T09:15:00+05:30"
+  },
+  {
+    "batch_id": "KC-12-20261123-AM",
+    "centre_id": "KC-12",
+    "shift": "AM",
+    "risk_score": 0.91,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "Temp rising (+0.6°C). Inspect chiller fault now",
+      "Never reached 4°C window"
+    ],
+    "scored_at": "2026-11-23T09:15:00+05:30"
+  },
+  {
+    "batch_id": "KC-19-20261123-AM",
+    "centre_id": "KC-19",
+    "shift": "AM",
+    "risk_score": 0.12,
+    "risk_level": "LOW",
+    "top_reasons": ["Normal cooling curve"],
+    "scored_at": "2026-11-23T09:15:00+05:30"
+  },
+  {
+    "batch_id": "KC-07-20261123-PM",
+    "centre_id": "KC-07",
+    "shift": "PM",
+    "risk_score": 0.61,
+    "risk_level": "MEDIUM",
+    "top_reasons": ["Slight cooling lag after peak intake"],
+    "scored_at": "2026-11-23T20:30:00+05:30"
+  },
+  {
+    "batch_id": "KC-01-20261123-PM",
+    "centre_id": "KC-01",
+    "shift": "PM",
+    "risk_score": 0.79,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "Agitator lag suspected; stir milk and check power"
+    ],
+    "scored_at": "2026-11-23T20:30:00+05:30"
+  },
+  {
+    "batch_id": "KC-04-20261123-PM",
+    "centre_id": "KC-04",
+    "shift": "PM",
+    "risk_score": 0.21,
+    "risk_level": "LOW",
+    "top_reasons": ["Target 4.0°C reached"],
+    "scored_at": "2026-11-23T20:30:00+05:30"
+  },
+  {
+    "batch_id": "KC-12-20261123-PM",
+    "centre_id": "KC-12",
+    "shift": "PM",
+    "risk_score": 0.48,
+    "risk_level": "MEDIUM",
+    "top_reasons": ["Warm intake batch; cooling steady"],
+    "scored_at": "2026-11-23T20:30:00+05:30"
+  },
+  {
+    "batch_id": "KC-19-20261123-PM",
+    "centre_id": "KC-19",
+    "shift": "PM",
+    "risk_score": 0.16,
+    "risk_level": "LOW",
+    "top_reasons": ["Optimal holding temperature"],
+    "scored_at": "2026-11-23T20:30:00+05:30"
+  }
+]
