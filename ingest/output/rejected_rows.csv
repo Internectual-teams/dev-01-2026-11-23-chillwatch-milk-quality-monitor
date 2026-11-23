@@ -1,0 +1,8 @@
+centre_id,chiller_id,batch_id,shift,reading_at,temp_c,litres_in_tank,reason
+KC-01,CHL-01,KC01-AM-01,AM,2026-11-23T07:00:00,3.4,420,duplicate_row
+KC-02,CHL-02,KC02-AM-01,AM,2026-11-23T06:00:00,,380,missing_required_field:temp_c; invalid_or_missing_temperature
+KC-02,CHL-02,KC02-AM-01,AM,2026-11-23T05:30:00,7.9,380,duplicate_row
+KC-02,CHL-02,KC02-PM-01,PM,2026-11-23T18:15:00,85.0,465,out_of_range_temperature:85.0
+KC-03,,KC03-AM-01,AM,2026-11-23T05:30:00,8.5,390,missing_required_field:chiller_id
+KC-03,CHL-03,KC03-AM-01,AM,2026-11-23T06:00:00,5.4,390,duplicate_row
+KC-03,CHL-03,KC03-PM-01,PM,2026-11-23T19:15:00,-3.5,440,out_of_range_temperature:-3.5
