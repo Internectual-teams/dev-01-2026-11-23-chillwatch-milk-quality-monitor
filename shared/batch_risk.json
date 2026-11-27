@@ -1,73 +1,5 @@
 [
   {
-    "batch_id": "KC-38-20260401-PM",
-    "centre_id": "KC-38",
-    "shift": "PM",
-    "risk_score": 0.006,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The tank held 1429 litres."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-07-20260402-AM",
-    "centre_id": "KC-07",
-    "shift": "AM",
-    "risk_score": 0.497,
-    "risk_level": "MEDIUM",
-    "top_reasons": [
-      "The highest recorded milk temperature was 28.6°C.",
-      "The milk averaged 18.9°C in the first hour.",
-      "This batch came from the morning collection."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-10-20260402-PM",
-    "centre_id": "KC-10",
-    "shift": "PM",
-    "risk_score": 0.087,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The tank held 1464 litres."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-14-20260402-PM",
-    "centre_id": "KC-14",
-    "shift": "PM",
-    "risk_score": 0.035,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The tank held 516 litres.",
-      "The milk averaged 17.2°C in the first hour."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-32-20260402-AM",
-    "centre_id": "KC-32",
-    "shift": "AM",
-    "risk_score": 0.019,
-    "risk_level": "LOW",
-    "top_reasons": [],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-20-20260403-AM",
-    "centre_id": "KC-20",
-    "shift": "AM",
-    "risk_score": 0.349,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The milk first reached 4°C after 75 minutes.",
-      "The milk averaged 13.7°C in the first hour."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
     "batch_id": "KC-07-20260404-AM",
     "centre_id": "KC-07",
     "shift": "AM",
@@ -78,57 +10,87 @@
       "The milk averaged 22.0°C in the first hour.",
       "The milk stayed above 6°C for 165 minutes."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-08-20260404-PM",
-    "centre_id": "KC-08",
-    "shift": "PM",
-    "risk_score": 0.515,
-    "risk_level": "MEDIUM",
-    "top_reasons": [
-      "The tank held 1815 litres.",
-      "The highest recorded milk temperature was 28.0°C.",
-      "The milk averaged 16.4°C in the first hour."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-21-20260404-PM",
-    "centre_id": "KC-21",
-    "shift": "PM",
-    "risk_score": 0.034,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The milk first reached 4°C after 180 minutes.",
-      "The tank held 1662 litres.",
-      "The milk averaged 22.1°C in the first hour."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-30-20260404-AM",
-    "centre_id": "KC-30",
+    "batch_id": "KC-31-20260712-AM",
+    "centre_id": "KC-31",
     "shift": "AM",
-    "risk_score": 0.092,
+    "risk_score": 0.008,
     "risk_level": "LOW",
     "top_reasons": [
-      "The tank held 1420 litres.",
-      "This batch came from the morning collection."
+      "The milk first reached 4°C after 60 minutes."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-35-20260404-PM",
-    "centre_id": "KC-35",
-    "shift": "PM",
-    "risk_score": 0.127,
+    "batch_id": "KC-38-20260502-AM",
+    "centre_id": "KC-38",
+    "shift": "AM",
+    "risk_score": 0.01,
     "risk_level": "LOW",
     "top_reasons": [
-      "The tank held 2011 litres.",
-      "The highest recorded milk temperature was 30.3°C."
+      "This batch came from the morning collection.",
+      "The tank held 1572 litres."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-34-20260628-AM",
+    "centre_id": "KC-34",
+    "shift": "AM",
+    "risk_score": 0.211,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The milk first reached 4°C after 75 minutes.",
+      "The milk averaged 14.2°C in the first hour."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-14-20260920-PM",
+    "centre_id": "KC-14",
+    "shift": "PM",
+    "risk_score": 0.281,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The tank held 2078 litres.",
+      "The highest recorded milk temperature was 33.4°C."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-18-20260424-PM",
+    "centre_id": "KC-18",
+    "shift": "PM",
+    "risk_score": 0.808,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "The tank held 2032 litres.",
+      "The highest recorded milk temperature was 34.1°C.",
+      "The milk averaged 21.8°C in the first hour."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-10-20260526-PM",
+    "centre_id": "KC-10",
+    "shift": "PM",
+    "risk_score": 0.033,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The tank held 1088 litres."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-03-20260628-PM",
+    "centre_id": "KC-03",
+    "shift": "PM",
+    "risk_score": 0.001,
+    "risk_level": "LOW",
+    "top_reasons": [],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
     "batch_id": "KC-38-20260404-PM",
@@ -139,95 +101,141 @@
     "top_reasons": [
       "The tank held 1380 litres."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-04-20260405-PM",
-    "centre_id": "KC-04",
+    "batch_id": "KC-32-20260823-AM",
+    "centre_id": "KC-32",
+    "shift": "AM",
+    "risk_score": 0.203,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The milk first reached 4°C after 165 minutes.",
+      "This batch came from the morning collection.",
+      "The tank held 1370 litres."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-19-20260424-PM",
+    "centre_id": "KC-19",
+    "shift": "PM",
+    "risk_score": 0.224,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The tank held 1948 litres.",
+      "The milk averaged 18.9°C in the first hour.",
+      "The highest recorded milk temperature was 32.3°C."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-26-20260808-PM",
+    "centre_id": "KC-26",
+    "shift": "PM",
+    "risk_score": 0.01,
+    "risk_level": "LOW",
+    "top_reasons": [
+      "The tank held 1457 litres.",
+      "The milk averaged 16.4°C in the first hour.",
+      "The milk first reached 4°C after 135 minutes."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-35-20260418-PM",
+    "centre_id": "KC-35",
     "shift": "PM",
     "risk_score": 0.012,
     "risk_level": "LOW",
     "top_reasons": [],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-05-20260405-AM",
-    "centre_id": "KC-05",
-    "shift": "AM",
-    "risk_score": 0.294,
+    "batch_id": "KC-39-20260505-PM",
+    "centre_id": "KC-39",
+    "shift": "PM",
+    "risk_score": 0.982,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "The milk never reached 4°C during the observation period.",
+      "The milk stayed above 6°C for 165 minutes.",
+      "The milk averaged 22.5°C in the first hour."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-34-20260502-PM",
+    "centre_id": "KC-34",
+    "shift": "PM",
+    "risk_score": 0.994,
+    "risk_level": "HIGH",
+    "top_reasons": [
+      "The milk never reached 4°C during the observation period.",
+      "The tank held 2084 litres.",
+      "The highest recorded milk temperature was 33.6°C."
+    ],
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
+  },
+  {
+    "batch_id": "KC-35-20260927-PM",
+    "centre_id": "KC-35",
+    "shift": "PM",
+    "risk_score": 0.018,
     "risk_level": "LOW",
     "top_reasons": [
-      "The highest recorded milk temperature was 30.3°C.",
-      "The tank held 1798 litres.",
-      "The milk averaged 17.5°C in the first hour."
+      "The milk averaged 16.8°C in the first hour."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-17-20260405-AM",
-    "centre_id": "KC-17",
-    "shift": "AM",
-    "risk_score": 0.022,
-    "risk_level": "LOW",
-    "top_reasons": [
-      "The tank held 1997 litres.",
-      "The milk first reached 4°C after 150 minutes."
-    ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-19-20260405-AM",
-    "centre_id": "KC-19",
-    "shift": "AM",
-    "risk_score": 0.068,
-    "risk_level": "LOW",
-    "top_reasons": [],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
-  },
-  {
-    "batch_id": "KC-24-20260406-AM",
-    "centre_id": "KC-24",
-    "shift": "AM",
-    "risk_score": 0.55,
+    "batch_id": "KC-18-20260910-PM",
+    "centre_id": "KC-18",
+    "shift": "PM",
+    "risk_score": 0.524,
     "risk_level": "MEDIUM",
     "top_reasons": [
-      "The milk averaged 19.4°C in the first hour.",
-      "The milk first reached 4°C after 165 minutes.",
-      "This batch came from the morning collection."
+      "The tank held 1752 litres.",
+      "The highest recorded milk temperature was 27.7°C.",
+      "The milk averaged 17.4°C in the first hour."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-28-20260406-AM",
-    "centre_id": "KC-28",
-    "shift": "AM",
-    "risk_score": 0.003,
+    "batch_id": "KC-11-20260614-PM",
+    "centre_id": "KC-11",
+    "shift": "PM",
+    "risk_score": 0.089,
     "risk_level": "LOW",
     "top_reasons": [
+      "The milk averaged 15.5°C in the first hour.",
       "The milk first reached 4°C after 90 minutes."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-12-20260407-AM",
-    "centre_id": "KC-12",
+    "batch_id": "KC-27-20260412-AM",
+    "centre_id": "KC-27",
     "shift": "AM",
-    "risk_score": 0.003,
-    "risk_level": "LOW",
+    "risk_score": 0.986,
+    "risk_level": "HIGH",
     "top_reasons": [
-      "The milk first reached 4°C after 105 minutes."
+      "The milk never reached 4°C during the observation period.",
+      "The milk stayed above 6°C for 180 minutes.",
+      "The milk averaged 22.5°C in the first hour."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   },
   {
-    "batch_id": "KC-28-20260407-PM",
-    "centre_id": "KC-28",
-    "shift": "PM",
-    "risk_score": 0.015,
+    "batch_id": "KC-05-20260606-AM",
+    "centre_id": "KC-05",
+    "shift": "AM",
+    "risk_score": 0.1,
     "risk_level": "LOW",
     "top_reasons": [
-      "The tank held 1322 litres."
+      "The highest recorded milk temperature was 28.6°C.",
+      "This batch came from the morning collection."
     ],
-    "scored_at": "2026-11-26T14:04:56.173496+00:00"
+    "scored_at": "2026-11-27T13:39:32.893444+00:00"
   }
 ]

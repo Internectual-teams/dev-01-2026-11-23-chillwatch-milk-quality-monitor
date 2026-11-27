@@ -59,7 +59,7 @@ IDs: centre_id `KC-01`..`KC-40`, route_id `R1`..`R6`, chiller_id `CH-<centre num
 - `ingest/clean_logs.py`: `clean_readings(raw: DataFrame) -> tuple[DataFrame, DataFrame]` returns (clean rows, rejected rows with a `reason` column). CLI: `python ingest/clean_logs.py`.
 - `ingest/batches.py`: `build_batches(register: DataFrame, readings: DataFrame) -> DataFrame`.
 - `features/build_features.py`: `build_features(readings: DataFrame, batches: DataFrame) -> DataFrame` (one row per batch).
-- `risk_model/score.py`: `score_batches(features: DataFrame, model_path="risk_model/model.joblib") -> list[dict]` (fields as in `batch_risk.json`). Risk levels: HIGH >= the threshold chosen in the model report, MEDIUM >= 0.35, else LOW.
+- `risk_model/score.py`: `score_batches(features: DataFrame, model_path="risk_model/model.joblib") -> list[dict]` (fields as in `batch_risk.json`). Risk levels: LOW for scores below 0.35, MEDIUM for scores at least 0.35 and below 0.70, and HIGH for scores at least 0.70. The separate cost-based alert cutoff is 0.05, as recorded in `risk_model/threshold.json`.
 - `alerts/rules.py`: `build_alerts(risks: list[dict], centres: DataFrame, now: datetime) -> list[dict]`; `alerts/escalate.py`: `escalate(alerts, now, sender) -> list[dict]`.
 - `assistant/tools.py`: `list_high_risk(route_id=None)`, `centre_status(centre_id)`, `batch_detail(batch_id)`, `open_alerts(centre_id=None)`; `assistant/agent.py`: `answer(question: str, llm=ask) -> str`.
 - `dashboard/`: static `index.html` + `styles.css` + `app.js`, reading `dashboard/data.js` which defines `window.CHILLWATCH = { centres: [...], risks: [...], alerts: [...] }` with the same fields as the shared files. The integration script regenerates `data.js` from `shared/`.
