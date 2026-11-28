@@ -1,0 +1,38 @@
+[
+  {
+    "alert_id": "ALT-KC-07-20261123-AM",
+    "batch_id": "KC-07-20261123-AM",
+    "centre_id": "KC-07",
+    "route_id": "R2",
+    "supervisor_name": "Suresh Kumar",
+    "level": "HIGH",
+    "message": "ChillWatch: KC-07 Hosahalli AM batch HIGH risk (82%). Tank still 7.4°C after 3h. Check chiller and stir milk.",
+    "status": "PENDING",
+    "created_at": "2026-11-23T23:59:01.753205+05:30",
+    "escalated_at": null
+  },
+  {
+    "alert_id": "ALT-KC-12-20261123-AM",
+    "batch_id": "KC-12-20261123-AM",
+    "centre_id": "KC-12",
+    "route_id": "R3",
+    "supervisor_name": "Manjunath B",
+    "level": "HIGH",
+    "message": "ChillWatch: KC-12 Channarayapatna East AM batch HIGH risk (91%). Temp rising (+0.6°C). Inspect chiller fault now.",
+    "status": "PENDING",
+    "created_at": "2026-11-23T23:59:01.753205+05:30",
+    "escalated_at": null
+  },
+  {
+    "alert_id": "ALT-KC-01-20261123-PM",
+    "batch_id": "KC-01-20261123-PM",
+    "centre_id": "KC-01",
+    "route_id": "R1",
+    "supervisor_name": "Ramesh Gowda",
+    "level": "HIGH",
+    "message": "ChillWatch: KC-01 Maddur Central PM batch HIGH risk (79%). Agitator lag suspected; stir milk and check power.",
+    "status": "PENDING",
+    "created_at": "2026-11-23T23:59:01.753205+05:30",
+    "escalated_at": null
+  }
+]
